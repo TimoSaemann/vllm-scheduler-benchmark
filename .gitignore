@@ -1,0 +1,9 @@
+# Old benchmark results
+old_results/
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
