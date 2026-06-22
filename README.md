@@ -18,7 +18,7 @@ The experiments show that scheduler tuning can significantly improve:
 
 - End-to-end latency
 - Time To First Token (TTFT)
-- A combined score balancing both metrics
+- A combined score balancing both metrics (score = latency + TTFT)
 
 depending on the model and workload characteristics.
 
@@ -95,7 +95,7 @@ Results are written to model-specific CSV files.
 
 For long-context RAG on an RTX 5090:
 
-| Model | Latency ↓ | TTFT ↓ | Score ↓ |
+| Model | Latency ↓ | TTFT ↓ | Score (Latency + TTFT) ↓ |
 |-------|----------:|-------:|--------:|
 | Llama 3.2 1B | 17% | 40% | 21% |
 | Gemma 3 1B | 21% | 53% | 28% |
